@@ -1,0 +1,68 @@
+[
+  {
+    "label": "home",
+    "url": "https://www.sdnbvc.edu.in/",
+    "chars": 4295,
+    "error": null
+  },
+  {
+    "label": "about",
+    "url": "https://www.sdnbvc.edu.in/about-us/",
+    "chars": 3493,
+    "error": null
+  },
+  {
+    "label": "programmes",
+    "url": "https://www.sdnbvc.edu.in/programmes-offered/",
+    "chars": 145,
+    "error": null
+  },
+  {
+    "label": "placement",
+    "url": "https://www.sdnbvc.edu.in/placement/",
+    "chars": 4756,
+    "error": null
+  },
+  {
+    "label": "examination",
+    "url": "https://www.sdnbvc.edu.in/controller-of-examination/",
+    "chars": 1930,
+    "error": null
+  },
+  {
+    "label": "research",
+    "url": "https://www.sdnbvc.edu.in/research/",
+    "chars": 1329,
+    "error": null
+  },
+  {
+    "label": "basic_sciences",
+    "url": "https://www.sdnbvc.edu.in/school-of-basic-sciences/",
+    "chars": 173,
+    "error": null
+  },
+  {
+    "label": "computational_sciences",
+    "url": "https://www.sdnbvc.edu.in/computational-sciences/",
+    "chars": 181,
+    "error": null
+  },
+  {
+    "label": "commerce",
+    "url": "https://www.sdnbvc.edu.in/school-of-commerce/",
+    "chars": 145,
+    "error": null
+  },
+  {
+    "label": "management",
+    "url": "https://www.sdnbvc.edu.in/school-of-management-studies/",
+    "chars": 177,
+    "error": null
+  },
+  {
+    "label": "vocational",
+    "url": "https://www.sdnbvc.edu.in/school-of-vocational-studies/",
+    "chars": 98,
+    "error": null
+  }
+]

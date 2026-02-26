@@ -1,0 +1,174 @@
+SOURCE: Local admission.html
+
+Admissions 2025-26
+How to Apply
+Download Prospectus
+Visit the official website and download the prospectus to understand
+                            programmes, eligibility, and fees.
+Check Eligibility
+Verify your eligibility based on your Class 12 marks, stream, and the
+                            programme requirements.
+Fill Application
+Complete the online application form and upload required documents (Mark
+                            sheets, TC, Community Certificate).
+Merit Admission
+Admission is based on merit in +2 examinations. A merit list is published.
+                            Selected candidates complete enrollment.
+How to Apply
+Download Prospectus
+Visit the official website and download the prospectus to understand
+                            programmes, eligibility, and fees.
+Check Eligibility
+Verify your eligibility based on your Class 12 marks, stream, and the
+                            programme requirements.
+Fill Application
+Complete the online application form and upload required documents (Mark
+                            sheets, TC, Community Certificate).
+Merit Admission
+Admission is based on merit in +2 examinations. A merit list is published.
+                            Selected candidates complete enrollment.
+Admission Eligibility
+Programme
+Stream
+Minimum Marks
+Key Subjects Required
+B.Sc. Computer Science
+Science / Computer Science
+Mathematics or Computer Science
+B.Sc. CS with Data Science / AI
+Science
+Mathematics or Computer Science
+B.C.A.
+Any Stream
+Mathematics in 10th or 12th
+B.Com General
+Commerce
+Commerce / Accountancy
+B.Com Accounting & Finance
+Commerce
+Commerce / Accountancy
+B.B.A.
+Any Stream
+No specific restriction
+B.A. English
+Any Stream
+English as a subject
+B.Sc. Mathematics
+Science (PCM)
+Mathematics as main subject
+B.Sc. Physics / Chemistry
+Science (PCM)
+Respective subject as main
+B.Sc. Psychology
+Any Stream
+Biology / Science preferred
+M.Sc. Computer Science
+B.Sc. CS or BCA
+50% in UG
+Computer Science UG degree
+B.Com or equivalent
+50% in UG
+Commerce UG degree
+Admission Eligibility
+Programme
+Stream
+Minimum Marks
+Key Subjects Required
+B.Sc. Computer Science
+Science / Computer Science
+Mathematics or Computer Science
+B.Sc. CS with Data Science / AI
+Science
+Mathematics or Computer Science
+B.C.A.
+Any Stream
+Mathematics in 10th or 12th
+B.Com General
+Commerce
+Commerce / Accountancy
+B.Com Accounting & Finance
+Commerce
+Commerce / Accountancy
+B.B.A.
+Any Stream
+No specific restriction
+B.A. English
+Any Stream
+English as a subject
+B.Sc. Mathematics
+Science (PCM)
+Mathematics as main subject
+B.Sc. Physics / Chemistry
+Science (PCM)
+Respective subject as main
+B.Sc. Psychology
+Any Stream
+Biology / Science preferred
+M.Sc. Computer Science
+B.Sc. CS or BCA
+50% in UG
+Computer Science UG degree
+B.Com or equivalent
+50% in UG
+Commerce UG degree
+Admission Calendar
+Admission Calendar
+Prospectus & Application
+Download Prospectus
+Download the official prospectus for complete
+                        information on all programmes, eligibility, fees, and admission process.
+Online Application
+Apply online through the official SDNBVC admission
+                        portal. Ensure all required documents are ready before starting.
+Prospectus & Application
+Download Prospectus
+Download the official prospectus for complete
+                        information on all programmes, eligibility, fees, and admission process.
+Online Application
+Apply online through the official SDNBVC admission
+                        portal. Ensure all required documents are ready before starting.
+Required Documents
+Academic Documents
+✓ Class 12 Mark Sheet (Original + 2 copies)
+✓ Class 10 Mark Sheet
+✓ Transfer Certificate from previous institution
+✓ Migration Certificate (if applicable)
+Identity Documents
+✓ Aadhaar Card copy
+✓ Community Certificate (BC/MBC/OBC/SC/ST)
+✓ Recent passport-size photographs (6 copies)
+✓ Income Certificate (if applicable)
+Other Documents
+✓ Completed application form
+✓ Application fee payment receipt
+✓ Conduct certificate from school
+✓ Sports/NCC/NSS certificates (if any)
+Required Documents
+Academic Documents
+✓ Class 12 Mark Sheet (Original + 2 copies)
+✓ Class 10 Mark Sheet
+✓ Transfer Certificate from previous institution
+✓ Migration Certificate (if applicable)
+Identity Documents
+✓ Aadhaar Card copy
+✓ Community Certificate (BC/MBC/OBC/SC/ST)
+✓ Recent passport-size photographs (6 copies)
+✓ Income Certificate (if applicable)
+Other Documents
+✓ Completed application form
+✓ Application fee payment receipt
+✓ Conduct certificate from school
+✓ Sports/NCC/NSS certificates (if any)
+Table Data: Programme | Stream | Minimum Marks | Key Subjects Required
+Table Data: B.Sc. Computer Science | Science / Computer Science | 50% | Mathematics or Computer Science
+Table Data: B.Sc. CS with Data Science / AI | Science | 50% | Mathematics or Computer Science
+Table Data: B.C.A. | Any Stream | 50% | Mathematics in 10th or 12th
+Table Data: B.Com General | Commerce | 50% | Commerce / Accountancy
+Table Data: B.Com Accounting & Finance | Commerce | 50% | Commerce / Accountancy
+Table Data: B.B.A. | Any Stream | 50% | No specific restriction
+Table Data: B.A. English | Any Stream | 45% | English as a subject
+Table Data: B.Sc. Mathematics | Science (PCM) | 50% | Mathematics as main subject
+Table Data: B.Sc. Physics / Chemistry | Science (PCM) | 50% | Respective subject as main
+Table Data: B.Sc. Psychology | Any Stream | 45% | Biology / Science preferred
+Table Data: M.Sc. Computer Science | B.Sc. CS or BCA | 50% in UG | Computer Science UG degree
+Table Data: M.Com | B.Com or equivalent | 50% in UG | Commerce UG degree

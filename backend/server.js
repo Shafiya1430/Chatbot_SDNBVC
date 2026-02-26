@@ -141,6 +141,15 @@ const COURSE_MAP = {
     },
 };
 
+// ── Verified Answers (Specific Question-Answer Pairs) ─────────────────────────
+const VERIFIED_ANSWERS = {
+    "who are you": "I am the official SDNBVC AI Assistant, designed to provide accurate and helpful information about SDNB Vaishnav College for Women. I can assist you with admissions, course details, campus facilities, and more!",
+    "is admission open": "Yes, admissions for the academic year **2025-2026** are currently **OPEN**. You can start your application process through the [Apply Online](https://www.sdnbvc.edu.in/admissions/) section on our website.",
+    "how to contact": "You can reach SDNBVC through the following channels:\n• 📞 **Phone:** 044-2836 1363\n• 📧 **Email:** principal@sdnbvc.edu.in\n• 🏢 **Office Hours:** 9:00 AM to 4:00 PM (Monday to Saturday)",
+    "where is the college": "SDNB Vaishnav College for Women is located at **Chromepet, Chennai - 600 044, Tamil Nadu, India**. It is conveniently located near the Chromepet Railway Station.",
+    "fees structure": "The fee structure varies by programme. For **Aided courses**, fees are nominal as per Government norms (approx. ₹3,000-₹5,000/year). For **Self-financed courses** like B.C.A. and B.Com, fees range between ₹50,000 to ₹70,000 for the entire 3-year duration. Please contact the admission office for a detailed fee breakdown.",
+};
+
 const CAREER_OUTCOMES = {
     it: 'IT companies (TCS, Infosys, Wipro, Amazon, etc.); Software Developer, Data Analyst, AI Engineer',
     government: 'TNPSC, SSC, Banking exams; Government sector roles',
@@ -239,6 +248,18 @@ app.post('/api/chat', async (req, res) => {
         const q = question.trim();
         const sid = (sessionId || 'default').toString().slice(0, 64);
         const session = getSession(sid);
+
+        // ── Check Verified Answers ──
+        const lowerQ = q.toLowerCase();
+        for (const [trigger, response] of Object.entries(VERIFIED_ANSWERS)) {
+            if (lowerQ.includes(trigger)) {
+                console.log(`[INFO] Specific Verified Answer triggered for: "${trigger}"`);
+                return res.json({
+                    answer: response,
+                    sources: ["https://www.sdnbvc.edu.in/"]
+                });
+            }
+        }
 
         // ── Course Guidance Multi-Turn ─────────────────────────────────────────
         if (isCourseGuidanceQuery(q) && session.step === 0) {
